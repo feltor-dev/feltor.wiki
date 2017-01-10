@@ -1,2 +1,2 @@
-- [Home](../Home)
-- [The src projects](../The-src-projects)
+- [Home](wiki)
+- [The src projects](wiki/The-src-projects)
