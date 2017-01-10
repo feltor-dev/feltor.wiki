@@ -1,6 +1,5 @@
 - [Home](Home)
-- [configuration](wiki/configuration)
-- [The src projects](wiki/The-src-projects)
-    - [The toefl project] (wiki/The-toefl-project)
-
-- [Diagnostics](wiki/The-diag-programs)
+- [configuration](configuration)
+- [The src projects](The-src-projects)
+    - [The toefl project] (The-toefl-project)
+- [Diagnostics](The-diag-programs)
