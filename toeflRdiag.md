@@ -1,4 +1,4 @@
-This program is the diagnostic program for the toefl project
+This program is the diagnostic program for the [toefl project](The-toefl-project)
 ## Input file
 A valid netcdf-4 file containing 
 
