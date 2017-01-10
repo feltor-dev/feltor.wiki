@@ -1,2 +1,2 @@
-- [Home](wiki)
+- [Home](wiki/Home)
 - [The src projects](wiki/The-src-projects)
