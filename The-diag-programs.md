@@ -1,0 +1,1 @@
+In the diag folder of FELTOR we gather diagnostics programs for the output files in the src directory.
