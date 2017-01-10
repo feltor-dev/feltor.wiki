@@ -11,3 +11,4 @@ The structure of the *.cu files typically consists of:
 - reading the input file
 - initialization of the fields and setup of solvers
 - the main timeloop consisting of advancing the timestepper and writing output to disk/visualizing results
+The programs also typically write to std::cout, which can be redirected to a file during execution
