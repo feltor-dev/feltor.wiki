@@ -62,3 +62,6 @@ mass                     | Dataset | 1 | mass integral (energy_time)
 
 
 ## links to publications
+- M. Wiesenberger, J. Madsen, and A. Kendl, "Radial convection of finite ion temperature, high amplitude
+plasma blobs", Phys. Plasmas 21, 092301 (2014) (https://doi.org/10.1063/1.4894220 )
+- R. Kube, O.E. Garcia, and M. Wiesenberger, "Amplitude and size scaling for interchange motions of plasma filaments", Phys. Plasmas 23, 122302 (2016) (https://doi.org/10.1063/1.4971220) 
