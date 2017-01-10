@@ -3,3 +3,4 @@
 - [The src projects](The-src-projects)
     - [The toefl project] (The-toefl-project)
 - [Diagnostics](The-diag-programs)
+    - [toeflRdiag] (toeflRdiag)
