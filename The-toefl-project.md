@@ -3,7 +3,7 @@
 ## Equations 
 
 ## structure of input file
-File format json
+File format: json
 
 |Name | Type | Example value | Description |
 |---| --- | --- | --- |
@@ -28,15 +28,34 @@ File format json
 |posY       | float |0.5    |  blob y-position in units of ly
 |lx         | float |200    |  lx in units of rho_s
 |ly         | float |200    |  ly in units of rho_s
+|friction   | float | 0     | friction coefficient in gravity model
 |bc_x   | char | "DIR"      |  boundary condition in x (one of PER, DIR, NEU, DIR_NEU or NEU_DIR)
 |bc_y   | char | "PER"      |  boundary condition in y (one of PER, DIR, NEU, DIR_NEU or NEU_DIR)
 |equations  | char | "global" |local, global, gravity_local, gravity_global
 |boussinesq | bool | false    |boussinesq approximation in global models true or false
-|friction   | float | 0     | friction coefficient in gravity model
+
 
 
 
 
 ## structure of output file
+File Format: netcdf-4 /hdf5
+
+Name | Type | Dimensionality | Description 
+---|---|---|---|
+inputfile  |             text attribute | 1 | verbose input file as a string 
+energy_time              | Dataset | 1 | timesteps at which 1d variables are written
+time                     | Dataset | 1 | time at which fields are written
+x                        | Dataset | 1 | x-coordinate 
+y                        | Dataset | 1 | y-coordinate
+electrons                | Dataset | 3 | electon density (time, y, x)
+ions                     | Dataset | 3 | ion density (time, y, x)
+potential                | Dataset | 3 | electric potential (time, y, x)
+vorticity                | Dataset | 3 | Laplacian of potential (time, y, x)
+dEdt                     | Dataset | 1 | change of energy per time (energy_time)
+dissipation              | Dataset | 1 | diffusion integrals (energy_time)
+energy                   | Dataset | 1 | total energy integral (energy_time)
+mass                     | Dataset | 1 | mass integral (energy_time) 
+
 
 ## links to publications
