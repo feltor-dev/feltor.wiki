@@ -31,7 +31,7 @@ File format: json
 |friction   | float | 0     | 0 | friction coefficient in gravity model
 |bc_x   | char | "DIR"      | - | boundary condition in x (one of PER, DIR, NEU, DIR_NEU or NEU_DIR)
 |bc_y   | char | "PER"      | - | boundary condition in y (one of PER, DIR, NEU, DIR_NEU or NEU_DIR)
-|equations  | char | "global" | "global" |local, global, gravity_local, gravity_global
+|equations  | char | "global" | "global" |local, global, gravity_local, gravity_global, drift_global
 |boussinesq | bool | false    | false |boussinesq approximation in global models true or false
 
 The default value is taken if the value name is not found in the input file. If there is no default and 
