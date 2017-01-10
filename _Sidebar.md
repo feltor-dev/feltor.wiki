@@ -1,2 +1,2 @@
-- [Home](Home.md)
-- [The src projects](The-src-projects.md)
+- [Home](../Home)
+- [The src projects](../The-src-projects)
