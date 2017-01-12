@@ -21,8 +21,8 @@ File format: json
 |eps_time  | float |1e-10   | - | accuracy of implicit time-stepper
 |curvature  | float |0.0001| - | magnetic curvature
 |tau        | float array | [-1.0, 1.0]      | - | T_s/(Z_s Te)
-mu        |  float array | [-1.0, 1.0]     |  m_s/(Z_s m_e)
-z           |  int array | [-1,1] | charge number
+mu        |  float array | [-1.0, 1.0] | -  |  m_s/(Z_s m_e)
+z           |  integer array | [-1,1] | - | charge number
 |nu_perp    | float |5e-3   | - | pependicular viscosity
 |amplitude  | float |1.0    | - | amplitude of the blob
 |sigma      | float |10     | - | blob variance in units of rho_s
