@@ -4,7 +4,7 @@ A valid netcdf-4 file containing
 
 | name | type | Dimensionality | description |
 | ---  | ---  | --- |----------- |
-| inputfile | text attribute | 1 | a json string containing parameters as described in the [toefl project](The-toefl-project)
+| inputfile | text attribute | 1 | a json string containing parameters as described in the [ep project](The-ep-project)
 | electrons | Dataset | 3 |  The electron density (time, y, x)
 | positrons  | Dataset | 3 | The positron density (time, y,x)
 | potential | Dataset | 3 | The electric potential (time, y, x)
