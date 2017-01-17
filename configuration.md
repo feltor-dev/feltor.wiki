@@ -1,2 +1,21 @@
 The Makefiles in FELTOR are configured by hardware specific *.mk files in the config folder. Every Makefile includes
 these files. 
+
+|parameter | default | description |
+|--- | ---| ---|
+| INCLUDE  | -I$(HOME)/include | cusp, thrust, json and the draw libraries. The default value (and also all cluster Makefiles) expects to find (symbolic links to ) these libraries in your home folder |
+| CC | g++ | C++ compiler
+| MPICC | mpic++  | mpi compiler
+| OPT | -O3 | optimization flag
+| NVCCARCH | -arch sm_20 | nvcc gpu compute capability
+| OMPFLAG | -fopenmp |openmp flag for CC and MPICC
+| LIBS | -lnetcdf -lhdf5 -lhdf5_hl | netcdf library for file output
+| JSONLIB | -L$(HOME)/include/json/../../src/lib_json -ljsoncpp | linker to the json library 
+| GLFLAGS  | $$(pkg-config --static --libs glfw3) | glfw3 installation (if glfw3 was installed correctly this should work) |
+
+Apart from these machine specific configurations there are also device specific configurations that
+are found in the file devices.mk These configurations are activated by setting the variable **device**
+
+| device | description| flags |
+| --- |--- | --- |
+| gpu | takes nvcc for the gpu specific code |  -DCUSP_DEVICE_BLAS_SYSTEM=CUSP_DEVICE_BLAS_CUBLAS -lcublas -DCUSP_USE_TEXTURE_MEMORY -D_FORCE_INLINES -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_CUDA  |
