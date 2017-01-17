@@ -3,7 +3,7 @@ This Wiki is the user-oriented documentation of the feltor library.
 ## What is FELTOR ?
 
 
-FELTOR is a scientific software package that
+FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific software package that
  - can be used to discretize and solve (gyro-)fluid equations in space and time
  - contains a core-library (the dG library from discontinuous Galerkin) of optimized (mostly linear algebra) numerical algorithms and functions 
  - includes HECTOR, a powerful high precision structured grid generator
