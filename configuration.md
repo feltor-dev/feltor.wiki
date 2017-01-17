@@ -14,8 +14,20 @@ these files.
 | GLFLAGS  | $$(pkg-config --static --libs glfw3) | glfw3 installation (if glfw3 was installed correctly this should work) |
 
 Apart from these machine specific configurations there are also device specific configurations that
-are found in the file devices.mk These configurations are activated by setting the variable **device**
+are found in the file devices.mk These configurations are activated by setting the variable **device**, which for now can take three different values:
 
-| device | description| flags |
+| value | description| flags |
 | --- |--- | --- |
 | gpu | takes nvcc for the gpu specific code |  -DCUSP_DEVICE_BLAS_SYSTEM=CUSP_DEVICE_BLAS_CUBLAS -lcublas -DCUSP_USE_TEXTURE_MEMORY -D_FORCE_INLINES -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_CUDA  |
+| omp | redirects device calls to OpenMP | -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_OMP |
+| mic | specific Intel Xeon Phi architecture | -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_OMP |
+
+The **device** variable can be activated inside a Makefile or on the command line e.g. 
+
+`make feltor device=omp`
+
+The last place to configure the behaviour of the library is the file 
+
+`feltor/inc/dg/backend/typedefs.cuh`
+
+where useful typedefs are defined. 
