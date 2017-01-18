@@ -1,5 +1,11 @@
 The Makefiles in FELTOR are configured by hardware specific *.mk files in the config folder. Every Makefile includes
-these files. 
+these files in the order  
+
+    `feltor/config/default.mk`  
+    `feltor/config/*.mk`    
+    `feltor/config/devices/devices.mk`     
+
+the machine specific config files can overwrite one of the following variables:
 
 |parameter | default | description |
 |--- | ---| ---|
@@ -13,8 +19,7 @@ these files.
 | JSONLIB | -L$(HOME)/include/json/../../src/lib_json -ljsoncpp | linker to the json library 
 | GLFLAGS  | $$(pkg-config --static --libs glfw3) | glfw3 installation (if glfw3 was installed correctly this should work) |
 
-Apart from these machine specific configurations there are also device specific configurations that
-are found in the file devices.mk These configurations are activated by setting the variable **device**, which for now can take three different values:
+The file `feltor/config/devices/devices.mk` defines device specific configurations and MACROS that essentially steer the behaviour of the cusp and thrust libraries and serve as include guards. These are activated by setting the variable **device**, which for now can take three different values:
 
 | value | description| flags |
 | --- |--- | --- |
@@ -22,7 +27,7 @@ are found in the file devices.mk These configurations are activated by setting t
 | omp | redirects device calls to OpenMP | -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_OMP |
 | mic | specific Intel Xeon Phi architecture | -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_OMP |
 
-The **device** variable can be activated inside a Makefile or on the command line e.g. 
+The **device** variable can be set inside a Makefile or on the command line e.g. 
 
 `make feltor device=omp`
 
