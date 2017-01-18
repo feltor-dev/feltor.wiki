@@ -5,7 +5,7 @@ these files in the order
     `feltor/config/*.mk`    
     `feltor/config/devices/devices.mk`     
 
-the machine specific config files can overwrite one of the following variables:
+The machine specific config files should have an include guard and can overwrite one of the following variables:
 
 |parameter | default | description |
 |--- | ---| ---|
