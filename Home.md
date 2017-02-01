@@ -1,4 +1,4 @@
-This Wiki is the user-oriented documentation of the feltor library.
+This Wiki is the **user-oriented** documentation of the feltor library and specifically contains the documentation of actual physical projects and diagnostics. For the developper oriented documentation containing our documentation of library functions [see here](http://feltor-dev.github.io/feltor/inc/dg/html/modules.html)
 
 ## What is FELTOR ?
 
