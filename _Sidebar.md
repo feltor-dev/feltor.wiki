@@ -1,5 +1,6 @@
 - [Home](Home)
-- [configuration](configuration)
+- [Configuration](Configuration)
+- [Design](Design)
 - [The src projects](The-src-projects)
     - [The toefl project](The-toefl-project)
     - [The ep plasma](The-ep-project)
