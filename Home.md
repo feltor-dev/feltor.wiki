@@ -21,4 +21,4 @@ FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific softwa
  - discretize equations on unstructured grids 
  - a particle in cell (PIC) code 
  
-![picture](../3dpic.jpg)
+![picture](3dpic.jpg)
