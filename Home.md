@@ -2,7 +2,6 @@ This Wiki is the **user-oriented** documentation of the feltor library and speci
 
 ## What is FELTOR ?
 
-
 FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific software package that
  - can be used to discretize and solve (gyro-)fluid equations in space and time
  - contains a core-library (the dG library from discontinuous Galerkin) of optimized (mostly linear algebra) numerical algorithms and functions 
@@ -10,6 +9,7 @@ FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific softwa
  - also includes a (serial) spectral library 
  - contains a collection of actual simulation projects and diagnostic programs of physical equations
 
+![3d plot of parallel velocity](https://github.com/feltor-dev/feltor/wiki/3dpic.jpg)
 ## Features
  - FELTOR is free software
  - executes in parallel on a multitude of hardware architectures from single core CPU to hybrid MPI + OpenMP/GPU 
@@ -21,4 +21,3 @@ FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific softwa
  - discretize equations on unstructured grids 
  - a particle in cell (PIC) code 
  
-![picture](3dpic.jpg)
