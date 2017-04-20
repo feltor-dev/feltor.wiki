@@ -1,0 +1,11 @@
+## Contributions are welcome
+
+We currently use the [fork and pull](https://help.github.com/articles/about-collaborative-development-models/) type of collaboration.
+Contributions are possible by making a [pull-request](https://help.github.com/articles/about-pull-requests/) to the official [feltor-dev/feltor](https://www.github.com/feltor-dev/feltor) develop branch.  This means you have to fork the feltor-dev/feltor repository. When you make a pull-request we will review the code and may require changes before your code is merged into the official branch. If you don't feel comfortable, you can always create a pull-request to [mwiesenberger/feltor](https://www.github.com/mwiesenberger/feltor) or [mrheld/feltor](https://www.github.com/mrheld/feltor) to get some advice or help on your code before going for the official branch. We only have one rule:
+
+- **The develop branch on feltor-dev/feltor must always be as stable and correct as possible** (we use the develop branch instead of the master branch for historical reasons)
+
+
+You can do whatever you want in your own repository but a suggestion would be to use something similar to the [github flow](https://guides.github.com/introduction/flow/). 
+Some time ago we also tried the [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/)
+but we find that it is unnecessarily complex and causes much confusion. 
