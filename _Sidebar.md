@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Contribution](Contribution)
 - [Configuration](Configuration)
 - [Design](Design)
 - [The src projects](The-src-projects)
