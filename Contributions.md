@@ -9,3 +9,8 @@ Contributions are possible by making a [pull-request](https://help.github.com/ar
 You can do whatever you want in your own repository but a suggestion would be to use something similar to the [github flow](https://guides.github.com/introduction/flow/). 
 Some time ago we also tried the [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/)
 but we find that it is unnecessarily complex and causes much confusion. 
+
+### Readability and Documentation
+When you contribute code it is important to us that your code is readable. As a rule of thumb you should be able to easily figure out what the code is doing even after you haven't looked at it for a month or two. Simple code is less error-prone and easy to use. 
+
+When you contribute new dg library functions or clases we require you to document them with Doxygen, for others to know what the function/class is supposed to do. When you work on a new source project or diagnostics you are invited to contribute to this wiki if you decide to make it available in the official repository. 
