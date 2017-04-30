@@ -9,7 +9,6 @@ algorithms and functions
  - includes HECTOR, a powerful high precision structured grid generator
  - contains a collection of actual simulation projects and diagnostic programs of physical equations
 
-![3d plot of parallel velocity](https://github.com/feltor-dev/feltor/wiki/3dpic.jpg)
 ## Features
  - FELTOR is free software
  - executes in parallel on a multitude of hardware architectures from single core CPU to hybrid MPI + OpenMP/GPU 
@@ -20,4 +19,9 @@ algorithms and functions
 ## What FELTOR is not or cannot
  - discretize equations on unstructured grids 
  - a particle in cell (PIC) code 
+
+## Terms of use
+The MIT License gives you great freedom in what you do with the code. It does, however, not free you from the need to name us as creators (s.a. [Contributions](Contributions) ). In a publication that uses FELTOR our preferred way would be to take a snapshot of the used code and create and cite a DOI via e.g. [Zenodo](http://www.zenodo.org) or to cite one of the existing DOIs if you did not alter the contained code in any way. We are happy if you cite our papers, but you don't have to just because you used our code and we certainly do not demand to be coauthors when we do not contribute directly to your results. 
  
+
+![3d plot of parallel velocity](https://github.com/feltor-dev/feltor/wiki/3dpic.jpg) 
