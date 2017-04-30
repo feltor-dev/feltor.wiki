@@ -3,10 +3,10 @@ This Wiki is the **user-oriented** documentation of the feltor library and speci
 ## What is FELTOR ?
 
 FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific software package that
- - can be used to discretize and solve (gyro-)fluid equations in space and time
- - contains a core-library (the dG library from discontinuous Galerkin) of optimized (mostly linear algebra) numerical algorithms and functions 
+ - contains a core-library (the dG library from discontinuous Galerkin) of optimized (mostly linear algebra) numerical 
+algorithms and functions 
+ - which can be used as a standalone library to discretize and solve two- and three-dimensional (gyro-)fluid equations in space and time
  - includes HECTOR, a powerful high precision structured grid generator
- - also includes a (serial) spectral library 
  - contains a collection of actual simulation projects and diagnostic programs of physical equations
 
 ![3d plot of parallel velocity](https://github.com/feltor-dev/feltor/wiki/3dpic.jpg)
