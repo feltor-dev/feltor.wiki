@@ -1,6 +1,7 @@
 ## Contributions are welcome
 
-We currently use the [fork and pull](https://help.github.com/articles/about-collaborative-development-models/) type of collaboration.
+We are always happy when you are interested in the code or want to contribute. 
+Currently we use the [fork and pull](https://help.github.com/articles/about-collaborative-development-models/) type of collaboration.
 Contributions are possible by making a [pull-request](https://help.github.com/articles/about-pull-requests/) to the official [feltor-dev/feltor](https://www.github.com/feltor-dev/feltor) develop branch.  This means you have to fork the feltor-dev/feltor repository. When you make a pull-request we will review the code and may require changes before your code is merged into the official branch. If you don't feel comfortable, you can always create a pull-request to [mwiesenberger/feltor](https://www.github.com/mwiesenberger/feltor) or [mrheld/feltor](https://www.github.com/mrheld/feltor) to get some advice or help on your code before going for the official branch. We only have one rule:
 
 - **The develop branch on feltor-dev/feltor must always be as stable and correct as possible** (we use the develop branch instead of the master branch for historical reasons)
@@ -14,3 +15,7 @@ but we find that it is unnecessarily complex and causes much confusion.
 When you contribute code it is important to us that your code is readable. As a rule of thumb you should be able to easily figure out what the code is doing even after you haven't looked at it for a month or two. Simple code is less error-prone and easy to use. 
 
 When you contribute new dg library functions or clases we require you to document them with Doxygen, for others to know what the function/class is supposed to do. When you work on a new source project or diagnostics you are invited to contribute to this wiki if you decide to make it available in the official repository. 
+
+### Legal stuff
+
+When you make a pull-request to the feltor-dev/feltor repository you agree to put your code under the MIT license. You will be automatically listed as a contributor to the code on the website. If you want to use a different license for your own contributions, please contact us. In your own fork/copy of the code the MIT License gives you great freedom in what you do. In fact, you can practically do whatever you please. The only thing you must do is to name us (Matthias Wiesenberger and Markus Held) as creators. 
