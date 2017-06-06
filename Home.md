@@ -21,7 +21,7 @@ algorithms and functions
  - a particle in cell (PIC) code 
 
 ## Terms of use
-The MIT License gives you great freedom in what you do with the code. It does, however, not free you from the need to name us as creators (s.a. [Contributions](Contributions) ), in particular in publications that use FELTOR to produce results. In this case we suggest to take a snapshot of the used code and create and cite a DOI via e.g. [Zenodo](http://www.zenodo.org) or to cite one of the existing DOIs if you did not alter the contained code in any way. We are happy if you cite our papers, but you don't have to just because you used our code and we certainly do not demand to be coauthors when we do not contribute directly to your results. 
+The MIT License gives you great freedom in what you do with the code. It basically allows you to do anything you like as long as you name us (Matthias Wiesenberger and Markus Held) as creators (s.a. [Contributions](Contributions) ), in particular in publications that use FELTOR to produce results. In this case we suggest to take a snapshot of the used code and create and cite a DOI via e.g. [Zenodo](http://www.zenodo.org) or to cite one of the existing DOIs if you did not alter the contained code in any way. We are happy if you cite our papers, but you don't have to just because you used our code and we certainly do not demand to be coauthors when we do not contribute directly to your results. 
  
 
 ![3d plot of parallel velocity](https://github.com/feltor-dev/feltor/wiki/3dpic.jpg) 
