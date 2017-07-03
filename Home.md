@@ -9,6 +9,8 @@ algorithms and functions
  - includes HECTOR, a powerful high precision structured grid generator
  - contains a collection of actual simulation projects and diagnostic programs of physical equations
 
+![structure](https://github.com/feltor-dev/feltor/wiki/FELTOR_table.jpg) 
+
 ## Features
  - FELTOR is free software
  - executes in parallel on a multitude of hardware architectures from single core CPU to hybrid MPI + OpenMP/GPU 
