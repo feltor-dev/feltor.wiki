@@ -8,3 +8,4 @@ The design pattern is called **"container free numerical algorithms"** and in ex
 ### Drawbacks
 * Each time the machine or the geometry is changed the code ultimately has to be recompiled 
 * Compilation takes a long time
+* The set of primitive functions provided restricts the number of possible numerical algorithms ( e.g. direct solvers cannot be implemented with this library)
