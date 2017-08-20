@@ -12,3 +12,23 @@ Go to the place where you want to download the library and
  $ ln -s path/to/jsoncpp/include/json # this last step is to make feltor work in the default configuration
 
 ```
+
+### How to visualize structured (curvilinear) grids in paraview?
+(The problem is that in our applications we usually write netcdf files and the conventions only specify how to store a rectangular, product space grid; and not how to provide the coordinate map of a structured grid)
+- open the netCDF file using "NetCDF generic and CF conventions"
+- create a Programmable Filter and copy/adapt the following Script
+```python
+import numpy as np
+from vtk.numpy_interface import dataset_adapter as dsa
+from vtk.numpy_interface import algorithms as algs
+executive = self.GetExecutive()
+outInfo = executive.GetOutputInformation(0)
+in_mesh=inputs[0]
+exts = [executive.UPDATE_EXTENT().Get(outInfo, i) for i in xrange(6)]
+output.SetExtent(exts) 
+X = in_mesh.PointData['x_XYP']
+Y = in_mesh.PointData['y_XYP']
+output.Points = algs.make_vector(X,Y)
+output.PointData.append(in_mesh.PointData['psi'], "psi")
+```
+generously created by Jean M. Favre, Swiss National Supercomputing Center
