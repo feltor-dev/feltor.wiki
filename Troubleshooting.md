@@ -18,6 +18,7 @@ Go to the place where you want to download the library and
 - open the netCDF file using "NetCDF generic and CF conventions"
 - create a Programmable Filter and copy/adapt the following Script
 ```python
+#example script created by Jean M. Favre, Swiss National Supercomputing Center
 import numpy as np
 from vtk.numpy_interface import dataset_adapter as dsa
 from vtk.numpy_interface import algorithms as algs
@@ -31,4 +32,4 @@ Y = in_mesh.PointData['y_XYP']
 output.Points = algs.make_vector(X,Y)
 output.PointData.append(in_mesh.PointData['psi'], "psi")
 ```
-generously created by Jean M. Favre, Swiss National Supercomputing Center
+
