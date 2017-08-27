@@ -1,11 +1,17 @@
 
 
-###Error handling
+### Error handling
+
+---
 The documentation is **binding**: if the input paramters meet the stated precondtions the result is what the documentation says it should be
 
-We define a **bug** in a code as a situation in which either the input paramters passed to a 
-function do not match the preconditions stated in the documentation, or 
-the preconditions are met but the result is not what the documentation says it is. 
+---
+
+_We define a **bug** in a code as a situation in which either the input paramters passed to a_
+_function do not match the preconditions stated in the documentation, or_
+_the preconditions are met but the result is not what the documentation says it is._
+
+
 
 Unfortunately, we cannot explicitly check all (pre- and post-)conditions inside a
 function because sometimes there is simply too much overhead to do so. 
@@ -35,5 +41,7 @@ meet the documentation. Unfortunately, we can never guarantee that a
 function always works correctly we can only proof that it works wrong. 
 However, we do write **a lot** of test programs to try to debug as good as we can.
 
-**He/she, who finds a bug, shall do everything in his/her power to get rid of it. **
+---
+**He/she, who finds a bug, shall do everything in his/her power to get rid of it.**
 
+---
