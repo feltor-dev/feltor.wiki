@@ -3,7 +3,4 @@
 - [Configuration](Configuration)
 - [Design](Design)
 - [Troubleshooting](Troubleshooting)
-- [The src projects](The-src-projects)
-    - [The ep plasma](The-ep-project)
-- [Diagnostics](The-diag-programs)
-    - [toeflEPdiag](toeflEPdiag)
+- [Error handling](error-handling)
