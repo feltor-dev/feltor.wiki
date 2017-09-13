@@ -12,6 +12,13 @@ Go to the place where you want to download the library and
  $ ln -s path/to/jsoncpp/include/json # this last step is to make feltor work in the default configuration
 
 ```
+#### I get an error:  'class Json::Value::CZString' is private?
+This happens when you compile with nvcc and use the 0.10.6 branch for Json. The error goes away by
+changing to the 0.y.z branch in json
+ ```sh
+ $ cd path/to/json
+ $ git checkout 0.y.z
+```
 
 ### How to visualize structured (curvilinear) grids in paraview?
 (The problem is that in our applications we usually write netcdf files and the conventions only specify how to store a rectangular, product space grid; and not how to provide the coordinate map of a structured grid)
