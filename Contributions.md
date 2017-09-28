@@ -14,7 +14,10 @@ but we find that it is unnecessarily complex and causes much confusion.
 ### Readability and Documentation
 When you contribute code it is important to us that your code is readable. As a rule of thumb you should be able to easily figure out what the code is doing even after you haven't looked at it for a month or two. Simple code is less error-prone and easy to use. 
 
-When you contribute new dg library functions or clases we require you to document them with Doxygen, for others to know what the function/class is supposed to do. When you work on a new source project or diagnostics you are invited to contribute to this wiki if you decide to make it available in the official repository. 
+When you contribute new dg library functions or clases we require you to document them with Doxygen, for others to know what the function/class is supposed to do. When you work on a new physical project or diagnostics you should write a technical documentation on the program(s) with LateX and upload it if you decide to make your project available in the official repository. 
+Please find the workflow associated with the documentation in the following graph:
+![contribution](https://github.com/feltor-dev/feltor/wiki/feltor_3.jpg) 
+
 
 ### Legal stuff
 
