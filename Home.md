@@ -1,21 +1,22 @@
-This Wiki is the **user-oriented** documentation of the feltor library and specifically contains the documentation of actual physical projects and diagnostics. For the developper oriented documentation containing our documentation of library functions [see here](http://feltor-dev.github.io/feltor/inc/dg/html/modules.html)
+This Wiki contains additional information about the FELTOR project including contribution guidelines and a Trouble-Shooting page. 
 
 ## What is FELTOR ?
 
 FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a scientific software package that
  - contains a core-library (the dG library from discontinuous Galerkin) of optimized (mostly linear algebra) numerical 
-algorithms and functions 
- - which can be used as a standalone library to discretize and solve two- and three-dimensional (gyro-)fluid equations in space and time
- - includes HECTOR, a powerful high precision structured grid generator
- - contains a collection of actual simulation projects and diagnostic programs of physical equations
+algorithms and functions targeted at the simulation of two- and three-dimensional fluid equations (magenta region)
+ - contains a collection of actual simulation projects and diagnostic programs of physical equations (blue region)
 
 ![structure](https://github.com/feltor-dev/feltor/wiki/FELTOR_table.jpg) 
+The graph visualizes that the project is further devided into modules that are based on top of each other. 
+This means that e.g. the topology level 3 makes use of the interface provided by the basic numerical algorithms (2)
+and the vector and matrix operations (1), but not the Advanced numerical schemes (4).
 
 ## Features
  - FELTOR is free software
  - executes in parallel on a multitude of hardware architectures from single core CPU to hybrid MPI + OpenMP/GPU 
- - modular software design implementing the so-called 'container-free numerical algorithms'
- - we  aim for the [FAIR](https://doi.org/10.1038/sdata.2016.18) (findable, accessible, interoperable, reusable) guiding principles of scientific data management 
+ - modular software design implementing the so-called 'container-free numerical algorithms' (s.a. [Design](Design))
+ - we aim for the [FAIR](https://doi.org/10.1038/sdata.2016.18) (findable, accessible, interoperable, reusable) guiding principles of scientific data management 
 
 
 ## What FELTOR is not or cannot
