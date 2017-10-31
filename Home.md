@@ -22,7 +22,10 @@ and the vector and matrix operations (1), but not the Advanced numerical schemes
 ## What FELTOR is not or cannot
  - discretize equations on unstructured grids 
  - a particle in cell (PIC) code 
+ - discretize more than three spatial dimensions (no kinetic code)
 
-## Terms of use
-The MIT License gives you great freedom in what you do with the code. It basically allows you to do anything you like as long as you name us (Matthias Wiesenberger and Markus Held) as creators (s.a. [Contributions](Contributions) ), in particular in publications that use FELTOR to produce results. In this case we suggest to take a snapshot of the used code and create and cite a DOI via e.g. [Zenodo](http://www.zenodo.org) or to cite one of the existing DOIs if you did not alter the contained code in any way. We are happy if you cite our papers, but you don't have to just because you used our code and we certainly do not demand to be coauthors when we do not contribute directly to your results. 
+## Reliability, Credibility, Speed
+
+Reliability and Credibility are two important concepts for a scientific software package such as FELTOR. We cannot guarantee the software to be free of bugs. In order to be as correct as possible we employ "unit-testing". Unit-testing means that every class and function we write is tested in at least one test program. This amounts to a plethora of tests for everything we publish. The test programs are designed to e.g. test convergence of algorithms or check the validity of output under different circumstances. 
+Moreover, we also write benchmark programs for performance critical functions (which means nearly all of them) to guarantee that we can achieve speed on every hardware that we support. 
  
