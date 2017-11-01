@@ -1,6 +1,0 @@
-- [Home](Home)
-- [Contributions](Contributions)
-- [Configuration](Configuration)
-- [Design](Design)
-- [Troubleshooting](Troubleshooting)
-- [Error handling](error-handling)
