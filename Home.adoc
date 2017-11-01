@@ -1,0 +1,51 @@
+This Wiki contains additional information about the FELTOR project
+including contribution guidelines and a Trouble-Shooting page.
+
+== What is FELTOR ?
+
+FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a modular
+scientific software package 
+
+.The structure of the FELTOR project
+image::https://github.com/feltor-dev/feltor/wiki/FELTOR_table.jpg[structure]
+
+User Zone:: a collection of actual [blue]#simulation projects and diagnostic
+programs# for two- and threedimensional drift- and gyrofluid models
+    6 Diagonstics::: These programs are designed to analyse the output from the application programs
+    5 Applications::: programs that execute simulations: read in input file(s), simulate, and either write results to disc or directly visualize them on screen
+
+Developper Zone:: the core [red]#discontinuous Galerkin (dG)
+library# of optimized (mostly linear algebra) numerical algorithms 
+and functions targeted at the simulation
+of two- and three-dimensional fluid equations 
+    4 Advanced algorithms::: Numerical schemes that are based on the existence of a geometry and/or a topology. These include e.g. the flux coordinate independent derivatives in arbitrary coordinates and multigrid algorithms.
+    3 Topology and Geometry::: Here, we introduce data structures and functions that represent the concepts of Topology and Geometry and operations defined on them
+    2 Basic algorithms::: Algorithms like conjugate gradient (CG) or Runge-Kutta schemes that can be implemented with linear algebra functions alone. 
+    1 Vector and Matrix operations::: On this "hardware abstraction" level we define the interface for various vector and matrix operations like additions, multiplications, scalar products and so on. These functions are then implemented  and optimized on a variety of hardware. 
+
+
+== Features
+
+* FELTOR is https://doi.org/10.1038/sdata.2016.18[FAIR] software
+* executes on a multitude of parallel hardware architectures
+* modular software design 
+
+== What FELTOR is not or cannot
+
+* discretize equations on unstructured grids
+* a particle in cell (PIC) code
+* discretize more than three spatial dimensions (no kinetic code)
+
+== Reliability, Credibility, Speed
+
+Reliability and Credibility are two important concepts for a scientific
+software package such as FELTOR. We cannot guarantee the software to be
+free of bugs. In order to be as correct as possible we employ
+"unit-testing". Unit-testing means that every class and function we
+write is tested in at least one test program. This amounts to a plethora
+of tests for everything we publish. The test programs are designed to
+e.g. test convergence of algorithms or check the validity of output
+under different circumstances. Moreover, we also write benchmark
+programs for performance critical functions (which means nearly all of
+them) to guarantee that we can achieve speed on every hardware that we
+support.

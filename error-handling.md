@@ -38,7 +38,7 @@ input parameter and then the function does not throw for these parameters.
 
 A bug is detected by checking that pre- and postconditions of a function 
 meet the documentation. Unfortunately, we can never guarantee that a 
-function always works correctly we can only proof that it works wrong. 
+function always works correctly we can only proof that it works incorrectly. 
 However, we do write **a lot** of test programs to try to debug as good as we can.
 
 ---
