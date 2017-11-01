@@ -1,4 +1,3 @@
-= Design 
 
 The dG library is built on compile-time polymorphism, i.e. templates. The template parameter is the machine you want to run the code on ( actually the container and matrix class in the code). 
 The design pattern is called *container free numerical algorithms*. 

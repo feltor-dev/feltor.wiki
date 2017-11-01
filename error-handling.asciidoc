@@ -1,5 +1,3 @@
-= Error handling
-
 ---
 The documentation is **binding**: if the input paramters meet the stated precondtions the result is what the documentation says it should be
 
