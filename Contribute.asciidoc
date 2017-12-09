@@ -16,8 +16,7 @@ or help on your code before going for the official branch. We only have
 one rule:
 
 * *The develop branch on feltor-dev/feltor must always be as stable and
-correct as possible* (we use the develop branch instead of the master
-branch for historical reasons)
+correct as possible* 
 
 You can do whatever you want in your own repository but a suggestion
 would be to use something similar to the
