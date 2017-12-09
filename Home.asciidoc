@@ -4,7 +4,7 @@ including contribution guidelines and a Trouble-Shooting page.
 == What is FELTOR ?
 
 FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a modular
-scientific software package 
+scientific software package that can roughly be divided into two parts
 
 .The structure of the FELTOR project
 image::https://github.com/feltor-dev/feltor/wiki/FELTOR_table.jpg[structure]
