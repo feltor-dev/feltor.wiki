@@ -1,12 +1,13 @@
 
-The dG library is built on compile-time polymorphism, i.e. templates. The template parameter is the hardware you want to run the code on ( represented by the container and matrix types in the software). 
+At its core the dG library is built on compile-time polymorphism. The template parameter is the hardware you want to run the code on ( represented by the container and matrix types in the software). 
 The design pattern is called *container free numerical algorithms*. 
 
 == Advantages
 
-* Numerical algorithms can be formulated in the code without specifying the hardware  
-* All advantages of polymorphism in general ( increased code readability, less code, less error prone, ... )
-* With the additional help of include guards our code compiles on machines without MPI, GPUs or nvcc available. 
+* Increased code readability. Numerical algorithms can be formulated without specifying the hardware or knowing the specific parallelization strategies.  
+* Fast execution. We can write specialized versions of performance critical functions for each targeted hardware including for example GPUs or Intel Xeon Phis. 
+* Easy to use. We are both developers and users of our library. We know the needs of a scientific application and we try to make our interfaces as intuitive as possible. 
+* Flexibility. Code runs unchanged on a large variety of hardware. The compiler chooses the correct implementation of functions at compile time. 
 
 == Drawbacks
 
