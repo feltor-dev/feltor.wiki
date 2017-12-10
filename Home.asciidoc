@@ -15,8 +15,8 @@ programs# for two- and three-dimensional drift- and gyrofluid models
 Developper Zone:: The core [red]#dg
 library# of optimized (mostly linear algebra) numerical algorithms 
 and functions centered around discontinuous Galerkin methods on structured grids 
-    4 Advanced algorithms::: Numerical schemes that are based on the existence of a geometry and/or a topology. These include e.g. the flux coordinate independent derivatives in arbitrary coordinates and multigrid algorithms.
-    3 Topology and Geometry::: Here, we introduce data structures and functions that represent the concepts of Topology and Geometry and operations defined on them
+    4 Advanced algorithms::: Numerical schemes that are based on the existence of a geometry and/or a topology. These include e.g. the flux coordinate independent derivatives in arbitrary coordinates (available through the _geometries_ extension _path/to/feltor/inc/geometries/geometries.h_) and multigrid algorithms.
+    3 Topology and Geometry::: Here, we introduce data structures and functions that represent the concepts of Topology and Geometry and operations defined on them. The _geometries_ extension implements a large variety of grids and grid generation algorithms that can be used here. 
     2 Basic algorithms::: Algorithms like conjugate gradient (CG) or Runge-Kutta schemes that can be implemented with linear algebra functions alone. 
     1 Vector and Matrix operations::: In this "hardware abstraction" level we define the interface for various vector and matrix operations like additions, multiplications, scalar products and so on. These functions are then implemented  and optimized on a variety of hardware architectures. 
 
