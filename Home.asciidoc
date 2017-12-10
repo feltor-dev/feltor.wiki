@@ -1,10 +1,8 @@
-This Wiki contains additional information about the FELTOR project
-including contribution guidelines and a Trouble-Shooting page.
 
 == What is FELTOR ?
 
 FELTOR (Full-F ELectromagnetic code in TORoidal geometry) is a modular
-scientific software package that can roughly be divided into two parts
+scientific software package that can roughly be divided into six parts described as follows
 
 .The structure of the FELTOR project
 image::https://github.com/feltor-dev/feltor/wiki/FELTOR_table.jpg[structure]
@@ -14,36 +12,12 @@ programs# for two- and three-dimensional drift- and gyrofluid models
     6 Diagonstics::: These programs are designed to analyse the output from the application programs
     5 Applications::: Programs that execute simulations: read in input file(s), simulate, and either write results to disc or directly visualize them on screen
 
-Developper Zone:: The core [red]#discontinuous Galerkin (dG)
+Developper Zone:: The core [red]#dg
 library# of optimized (mostly linear algebra) numerical algorithms 
-and functions targeted at the simulation
-of two- and three-dimensional fluid equations 
+and functions centered around discontinuous Galerkin methods on structured grids 
     4 Advanced algorithms::: Numerical schemes that are based on the existence of a geometry and/or a topology. These include e.g. the flux coordinate independent derivatives in arbitrary coordinates and multigrid algorithms.
     3 Topology and Geometry::: Here, we introduce data structures and functions that represent the concepts of Topology and Geometry and operations defined on them
     2 Basic algorithms::: Algorithms like conjugate gradient (CG) or Runge-Kutta schemes that can be implemented with linear algebra functions alone. 
-    1 Vector and Matrix operations::: On this "hardware abstraction" level we define the interface for various vector and matrix operations like additions, multiplications, scalar products and so on. These functions are then implemented  and optimized on a variety of hardware. 
+    1 Vector and Matrix operations::: In this "hardware abstraction" level we define the interface for various vector and matrix operations like additions, multiplications, scalar products and so on. These functions are then implemented  and optimized on a variety of hardware architectures. 
 
 
-== Features
-
-* FELTOR is https://doi.org/10.1038/sdata.2016.18[FAIR] software
-* Executes on a multitude of parallel hardware architectures
-* Modular, easy-to-use software design 
-
-== What FELTOR is not or cannot
-
-* A particle in cell (PIC) code
-* Discretize equations on unstructured grids
-* Discretize more than three spatial dimensions (e.g. in kinetic equations)
-
-== Reliability, Credibility, Speed
-
-Reliability and Credibility are two important concepts for a scientific
-software package such as FELTOR. In order to be as correct as possible we employ
-*unit-testing*. Unit-testing means that every class and function we
-write and publish is tested in at least one test program. These test programs are designed to
-e.g. test convergence of algorithms or check the validity of output
-under various circumstances. Moreover, we also write *benchmark
-programs* for performance critical functions (which means nearly all of
-them) to guarantee that we can achieve speed on every hardware that we
-support.
