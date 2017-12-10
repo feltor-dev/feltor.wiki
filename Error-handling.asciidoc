@@ -1,3 +1,11 @@
+
+Reliability and Credibility are two important concepts for a scientific
+software package such as FELTOR. In order to be as correct as possible we 
+write at least one test program to every class and function we
+write and publish (unit testing). These test programs are designed to
+e.g. test convergence of algorithms or check the validity of output
+under various circumstances. In this context, we place a high value on documentation:
+
 ---
 The documentation is **binding**: if the input paramters meet the stated precondtions the result is what the documentation says it should be
 
