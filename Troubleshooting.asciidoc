@@ -28,8 +28,12 @@ git checkout 0.y.z
 (The problem is that in our applications we usually write netcdf files
 and the conventions only specify how to store a rectangular, product
 space grid; and not how to provide the coordinate map of a structured
-grid) - open the netCDF file using "NetCDF generic and CF conventions" -
-create a Programmable Filter and copy/adapt the following Script
+grid) 
+
+- open the netCDF file using "NetCDF generic and CF conventions" 
+- apply a "CleanToGrid" Filter
+- create a Programmable Filter and insert/adapt the following Script, 
+
 
 [source,python]
 ----
@@ -47,3 +51,4 @@ Y = in_mesh.PointData['y_XYP']
 output.Points = algs.make_vector(X,Y)
 output.PointData.append(in_mesh.PointData['psi'], "psi")
 ----
+- Change the "Output Data Set Type" to "vtkStructuredGrid"
